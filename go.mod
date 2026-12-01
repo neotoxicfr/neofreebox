@@ -3,7 +3,7 @@ module github.com/neotoxicfr/neofreebox
 go 1.27.4
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	golang.org/x/crypto v0.59.0
 	golang.org/x/sync v0.25.0
 	rsc.io/qr v0.2.0
